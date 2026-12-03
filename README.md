@@ -2,7 +2,7 @@
 
 **Study Mate** is an AI study assistant built with **Retrieval-Augmented Generation (RAG)**. Upload your notes (`.txt` or `.pdf`), ask questions in plain language, and get answers based **only on your own documents**, with the source file and page shown for every answer.
 
-🔗 **Live demo:** _add your Streamlit link here_
+🔗 **Live demo:** _https://studymate-wuuzfbmuwx3v9etkjxadapp.streamlit.app/_
 
 ---
 
